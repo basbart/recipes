@@ -1,0 +1,213 @@
+{
+  "recipes": [
+    {
+      "title": "Kip Tikka Masala",
+      "description": "Een romige en licht gekruide kip curry met tomaten en yoghurt. Perfect voor wie net begint met Indiase gerechten.",
+      "ingredients": [
+        "kipfilet",
+        "yoghurt",
+        "tomatenpuree",
+        "room",
+        "ui",
+        "knoflook",
+        "gember",
+        "garam masala",
+        "kurkuma",
+        "komijn",
+        "koriander"
+      ],
+      "cuisine": "indian",
+      "cook_time": 35,
+      "calories": 420,
+      "tags": ["carnivore", "comfort-food", "romig", "mild", "populair", "familie-vriendelijk"]
+    },
+    {
+      "title": "Rode Linzen Dal",
+      "description": "Een voedzame en verwarmende linzensoep met aromatische kruiden. Simpel, gezond en heerlijk met rijst of naanbrood.",
+      "ingredients": [
+        "rode linzen",
+        "ui",
+        "tomaten",
+        "knoflook",
+        "gember",
+        "kurkuma",
+        "komijn",
+        "koriander",
+        "kokosmelk",
+        "spinazie"
+      ],
+      "cuisine": "indian",
+      "cook_time": 30,
+      "calories": 280,
+      "tags": ["vegan", "healthy", "one-pot", "budgetvriendelijk", "protein-rijk", "comfort-food"]
+    },
+    {
+      "title": "Paneer Tikka Masala",
+      "description": "Gegrilde Indiase kaasblokjes in een romige tomatensaus met warme kruiden. Een vegetarische klassieker die iedereen zal smaken.",
+      "ingredients": [
+        "paneer",
+        "yoghurt",
+        "tomaten",
+        "room",
+        "ui",
+        "knoflook",
+        "gember",
+        "garam masala",
+        "paprikapoeder",
+        "kasuri methi"
+      ],
+      "cuisine": "indian",
+      "cook_time": 40,
+      "calories": 390,
+      "tags": ["vegetarian", "romig", "protein-rijk", "comfort-food", "populair"]
+    },
+    {
+      "title": "Goan Vis Curry",
+      "description": "Een licht pittige viskerry met kokosmelk en tamarinde. Fris, aromatisch en klaar in een handomdraai.",
+      "ingredients": [
+        "witte visfilet",
+        "kokosmelk",
+        "ui",
+        "tomaten",
+        "knoflook",
+        "gember",
+        "kurkuma",
+        "rode chilipeper",
+        "korianderzaad",
+        "tamarinde",
+        "verse koriander"
+      ],
+      "cuisine": "indian",
+      "cook_time": 25,
+      "calories": 310,
+      "tags": ["pescetarian", "spicy", "healthy", "licht", "exotisch", "snel"]
+    },
+    {
+      "title": "Chana Masala",
+      "description": "Pittige kikkererwten in een dikke tomatensaus met verse kruiden. Een veganistische krachtpatser vol smaak en vezels.",
+      "ingredients": [
+        "kikkererwten",
+        "tomaten",
+        "ui",
+        "knoflook",
+        "gember",
+        "kurkuma",
+        "garam masala",
+        "komijn",
+        "koriander",
+        "verse koriander",
+        "citroen"
+      ],
+      "cuisine": "indian",
+      "cook_time": 30,
+      "calories": 320,
+      "tags": ["vegan", "spicy", "protein-rijk", "healthy", "budgetvriendelijk", "populair"]
+    },
+    {
+      "title": "Butter Chicken",
+      "description": "Malse stukjes kip in een fluweel zachte botersaus met tomaten. Het ultieme Indiase comfort food gerecht.",
+      "ingredients": [
+        "kipfilet",
+        "yoghurt",
+        "tomatenpuree",
+        "room",
+        "boter",
+        "ui",
+        "knoflook",
+        "gember",
+        "garam masala",
+        "kasuri methi",
+        "honing"
+      ],
+      "cuisine": "indian",
+      "cook_time": 45,
+      "calories": 480,
+      "tags": ["carnivore", "comfort-food", "romig", "indulgent", "zoet-hartig", "populair"]
+    },
+    {
+      "title": "Aloo Gobi",
+      "description": "Geroosterde aardappelen en bloemkool met aromatische kruiden. Een eenvoudig droog gerecht vol smaak en textuur.",
+      "ingredients": [
+        "aardappelen",
+        "bloemkool",
+        "ui",
+        "tomaten",
+        "knoflook",
+        "gember",
+        "kurkuma",
+        "komijn",
+        "koriander",
+        "verse koriander"
+      ],
+      "cuisine": "indian",
+      "cook_time": 35,
+      "calories": 240,
+      "tags": ["vegan", "healthy", "budgetvriendelijk", "comfort-food", "koolhydraat-rijk"]
+    },
+    {
+      "title": "Palak Paneer",
+      "description": "Zachte kaasblokjes in een romige spinaziesaus met verse kruiden. Gezond, voedzaam en heerlijk groen.",
+      "ingredients": [
+        "paneer",
+        "spinazie",
+        "room",
+        "ui",
+        "tomaten",
+        "knoflook",
+        "gember",
+        "garam masala",
+        "komijn",
+        "nootmuskaat"
+      ],
+      "cuisine": "indian",
+      "cook_time": 30,
+      "calories": 350,
+      "tags": ["vegetarian", "healthy", "romig", "ijzer-rijk", "groen", "protein-rijk"]
+    },
+    {
+      "title": "Kip Biryani",
+      "description": "Geurige rijst met gekruide kip, geroosterde uien en noten. Een feestelijk eenpansgerecht dat er indrukwekkend uitziet.",
+      "ingredients": [
+        "basmatirijst",
+        "kipfilet",
+        "yoghurt",
+        "ui",
+        "knoflook",
+        "gember",
+        "saffraan",
+        "garam masala",
+        "kardemom",
+        "kaneel",
+        "cashewnoten",
+        "rozijnen"
+      ],
+      "cuisine": "indian",
+      "cook_time": 60,
+      "calories": 520,
+      "tags": ["carnivore", "one-pot", "feestelijk", "aromatisch", "indulgent"]
+    },
+    {
+      "title": "Groente Korma",
+      "description": "Gemengde groenten in een milde, romige noten-yoghurtsaus. Zacht van smaak en perfect voor het hele gezin.",
+      "ingredients": [
+        "bloemkool",
+        "wortelen",
+        "doperwten",
+        "aardappelen",
+        "cashewnoten",
+        "yoghurt",
+        "room",
+        "ui",
+        "knoflook",
+        "gember",
+        "garam masala",
+        "kurkuma",
+        "kardemom"
+      ],
+      "cuisine": "indian",
+      "cook_time": 35,
+      "calories": 310,
+      "tags": ["vegetarian", "mild", "romig", "comfort-food", "familie-vriendelijk", "gezond"]
+    }
+  ]
+}
