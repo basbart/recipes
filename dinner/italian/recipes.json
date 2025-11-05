@@ -1,0 +1,1157 @@
+{
+  "recipes": [
+    {
+      "title": "Spaghetti Carbonara",
+      "description": "Romige pasta met knapperig spek, eieren en Parmezaanse kaas. Een klassiek Romeins gerecht dat binnen 20 minuten op tafel staat.",
+      "ingredients": ["spaghetti", "pancetta", "eieren", "Parmezaanse kaas", "zwarte peper"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 520,
+      "tags": ["carnivoor", "comfort-food", "klassiek", "snel", "pasta"]
+    },
+    {
+      "title": "Margherita Pizza",
+      "description": "Klassieke pizza met verse tomatensaus, mozzarella en basilicum. Simpel maar heerlijk.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "basilicum", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 450,
+      "tags": ["vegetarisch", "klassiek", "comfort-food", "pizza"]
+    },
+    {
+      "title": "Lasagne Bolognese",
+      "description": "Gelaagde ovenschotel met rijke vleessaus, bechamelsaus en kaas. Perfect voor het hele gezin.",
+      "ingredients": ["lasagnebladen", "gehakt", "tomatensaus", "bechamelsaus", "Parmezaanse kaas", "mozzarella"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 680,
+      "tags": ["carnivoor", "comfort-food", "ovenschotel", "gezinsmaaltijd"]
+    },
+    {
+      "title": "Risotto ai Funghi",
+      "description": "Romige risotto met diverse paddenstoelen en Parmezaanse kaas. Een elegante vegetarische klassieker.",
+      "ingredients": ["arborio rijst", "paddenstoelen", "groentebouillon", "witte wijn", "Parmezaanse kaas", "ui", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 420,
+      "tags": ["vegetarisch", "comfort-food", "risotto", "paddenstoelen"]
+    },
+    {
+      "title": "Penne Arrabbiata",
+      "description": "Pittige tomatensaus met knoflook en peperoncino. Perfect voor liefhebbers van spicy food.",
+      "ingredients": ["penne", "tomaten", "knoflook", "peperoncino", "olijfolie", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 380,
+      "tags": ["vegan", "spicy", "snel", "pasta", "gezond"]
+    },
+    {
+      "title": "Osso Buco",
+      "description": "Langzaam gestoofde kalfsoester in rijke tomatensaus met gremolata. Een feestelijk hoofdgerecht.",
+      "ingredients": ["kalfsoester", "tomaten", "wortel", "selderij", "ui", "witte wijn", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 580,
+      "tags": ["carnivoor", "feestelijk", "stoofpot", "klassiek"]
+    },
+    {
+      "title": "Caprese Salade",
+      "description": "Frisse salade met tomaat, mozzarella en basilicum. Een lichte en smaakvolle maaltijd.",
+      "ingredients": ["tomaten", "mozzarella", "basilicum", "olijfolie", "balsamico"],
+      "cuisine": "italian",
+      "cook_time": 10,
+      "calories": 280,
+      "tags": ["vegetarisch", "gezond", "snel", "licht", "salade"]
+    },
+    {
+      "title": "Spaghetti Aglio e Olio",
+      "description": "Eenvoudige pasta met knoflook, olijfolie en peperoncino. Minimale ingrediënten, maximale smaak.",
+      "ingredients": ["spaghetti", "knoflook", "olijfolie", "peperoncino", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 420,
+      "tags": ["vegan", "snel", "simpel", "pasta", "spicy"]
+    },
+    {
+      "title": "Saltimbocca alla Romana",
+      "description": "Kalfslappen met Parmaham en salie in witte wijnsaus. Een elegant en snel gerecht.",
+      "ingredients": ["kalfslappen", "Parmaham", "salie", "witte wijn", "boter"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 480,
+      "tags": ["carnivoor", "feestelijk", "snel", "klassiek"]
+    },
+    {
+      "title": "Panzanella",
+      "description": "Toscaanse broodsalade met tomaten, komkommer en basilicum. Perfect om oud brood te gebruiken.",
+      "ingredients": ["oud brood", "tomaten", "komkommer", "rode ui", "basilicum", "olijfolie", "rode wijnazijn"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 320,
+      "tags": ["vegan", "salade", "gezond", "restjesrecept"]
+    },
+    {
+      "title": "Melanzane alla Parmigiana",
+      "description": "Gelaagde aubergine met tomatensaus en kaas. Een heerlijke vegetarische ovenschotel.",
+      "ingredients": ["aubergine", "tomatensaus", "mozzarella", "Parmezaanse kaas", "basilicum"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 420,
+      "tags": ["vegetarisch", "ovenschotel", "comfort-food", "klassiek"]
+    },
+    {
+      "title": "Spaghetti alle Vongole",
+      "description": "Pasta met verse venusschelpen in witte wijnsaus met knoflook. Een frisse zeevruchten klassieker.",
+      "ingredients": ["spaghetti", "venusschelpen", "knoflook", "witte wijn", "peterselie", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 450,
+      "tags": ["pescetarisch", "zeevruchten", "klassiek", "pasta"]
+    },
+    {
+      "title": "Minestrone",
+      "description": "Hartige groentesoep met bonen en pasta. Een voedzame en gezonde eenpansmaaltijd.",
+      "ingredients": ["diverse groenten", "witte bonen", "tomaten", "pasta", "groentebouillon", "kruiden"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 280,
+      "tags": ["vegan", "soep", "gezond", "one-pot", "comfort-food"]
+    },
+    {
+      "title": "Pollo alla Cacciatora",
+      "description": "Kip gestoord met tomaten, paprika en olijven. Een rustiek en smaakrijk gerecht.",
+      "ingredients": ["kip", "tomaten", "paprika", "olijven", "ui", "knoflook", "kruiden"],
+      "cuisine": "italian",
+      "cook_time": 50,
+      "calories": 520,
+      "tags": ["carnivoor", "stoofpot", "comfort-food", "gezond"]
+    },
+    {
+      "title": "Gnocchi al Pomodoro",
+      "description": "Zachte aardappelgnocchi in verse tomatensaus met basilicum. Lekker romig en vullend.",
+      "ingredients": ["gnocchi", "tomaten", "knoflook", "basilicum", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 440,
+      "tags": ["vegetarisch", "comfort-food", "snel", "pasta"]
+    },
+    {
+      "title": "Bruschetta",
+      "description": "Knapperig geroosterd brood met tomaten, knoflook en basilicum. Perfect als lichte maaltijd.",
+      "ingredients": ["ciabatta", "tomaten", "knoflook", "basilicum", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 250,
+      "tags": ["vegan", "antipasto", "snel", "licht"]
+    },
+    {
+      "title": "Risotto alla Milanese",
+      "description": "Gouden risotto met saffraan en Parmezaanse kaas. Een luxe bijgerecht dat ook als hoofdgerecht kan.",
+      "ingredients": ["arborio rijst", "saffraan", "witte wijn", "bouillon", "Parmezaanse kaas", "ui", "boter"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 450,
+      "tags": ["vegetarisch", "risotto", "feestelijk", "klassiek"]
+    },
+    {
+      "title": "Penne alla Vodka",
+      "description": "Romige tomatensaus met vodka en room. Een decadent en snel pastarecept.",
+      "ingredients": ["penne", "tomaten", "vodka", "room", "ui", "knoflook", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 520,
+      "tags": ["vegetarisch", "comfort-food", "pasta", "romig"]
+    },
+    {
+      "title": "Insalata di Mare",
+      "description": "Frisse zeevruchten salade met citroen en peterselie. Perfect voor warme zomeravonden.",
+      "ingredients": ["gemengde zeevruchten", "citroen", "peterselie", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 320,
+      "tags": ["pescetarisch", "salade", "gezond", "licht", "zeevruchten"]
+    },
+    {
+      "title": "Pasta e Fagioli",
+      "description": "Hartige soep met pasta en bonen. Een klassieke Italiaanse troostmaaltijd.",
+      "ingredients": ["pasta", "borlotti bonen", "tomaten", "selderij", "wortel", "ui", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 380,
+      "tags": ["vegan", "soep", "comfort-food", "gezond", "one-pot"]
+    },
+    {
+      "title": "Vitello Tonnato",
+      "description": "Koud kalfsvlees met romige tonijnsaus. Een verfrissende zomerse klassieker.",
+      "ingredients": ["kalfsvlees", "tonijn", "kappertjes", "ansjovis", "mayonaise", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 420,
+      "tags": ["carnivoor", "koud", "feestelijk", "zomer"]
+    },
+    {
+      "title": "Pizza Quattro Formaggi",
+      "description": "Pizza met vier verschillende kaassoorten. Voor echte kaasliefhebbers.",
+      "ingredients": ["pizzadeeg", "mozzarella", "gorgonzola", "Parmezaanse kaas", "fontina"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 580,
+      "tags": ["vegetarisch", "pizza", "comfort-food", "kazig"]
+    },
+    {
+      "title": "Caponata",
+      "description": "Zoetzure aubergine stoofpot met tomaten en kappertjes. Een veelzijdige Siciliaanse klassieker.",
+      "ingredients": ["aubergine", "tomaten", "kappertjes", "olijven", "selderij", "azijn", "suiker"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 220,
+      "tags": ["vegan", "bijgerecht", "gezond", "zoetzuur"]
+    },
+    {
+      "title": "Spaghetti Puttanesca",
+      "description": "Pittige tomatensaus met ansjovis, olijven en kappertjes. Vol smaak en karakter.",
+      "ingredients": ["spaghetti", "tomaten", "ansjovis", "olijven", "kappertjes", "knoflook", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 440,
+      "tags": ["pescetarisch", "pasta", "spicy", "snel"]
+    },
+    {
+      "title": "Ribollita",
+      "description": "Toscaanse brood- en groentesoep met boerenkool. Een voedzame en hartverwarmende maaltijd.",
+      "ingredients": ["boerenkool", "witte bonen", "tomaten", "oud brood", "wortel", "selderij", "ui"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 320,
+      "tags": ["vegan", "soep", "comfort-food", "gezond", "restjesrecept"]
+    },
+    {
+      "title": "Frittata di Zucchine",
+      "description": "Italiaanse omelet met courgette en Parmezaanse kaas. Perfect voor een snelle avondmaaltijd.",
+      "ingredients": ["eieren", "courgette", "Parmezaanse kaas", "ui", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 320,
+      "tags": ["vegetarisch", "snel", "gezond", "ei-gerecht"]
+    },
+    {
+      "title": "Branzino al Forno",
+      "description": "Hele zeebaars uit de oven met citroen en kruiden. Indrukwekkend en verrassend eenvoudig.",
+      "ingredients": ["zeebaars", "citroen", "knoflook", "rozemarijn", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 380,
+      "tags": ["pescetarisch", "vis", "gezond", "ovenschotel"]
+    },
+    {
+      "title": "Pasta alla Norma",
+      "description": "Siciliaanse pasta met gefrituurde aubergine en ricotta salata. Een heerlijk vegetarisch gerecht.",
+      "ingredients": ["pasta", "aubergine", "tomaten", "ricotta salata", "basilicum", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 480,
+      "tags": ["vegetarisch", "pasta", "klassiek", "siciliaans"]
+    },
+    {
+      "title": "Polpette al Sugo",
+      "description": "Italiaanse gehaktballetjes in tomatensaus. Favoriet bij jong en oud.",
+      "ingredients": ["gehakt", "broodkruim", "ei", "Parmezaanse kaas", "tomatensaus", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 520,
+      "tags": ["carnivoor", "comfort-food", "gezinsmaaltijd", "klassiek"]
+    },
+    {
+      "title": "Farro Salad",
+      "description": "Gezonde graansalade met farro, gegrilde groenten en rucola. Vullend en voedzaam.",
+      "ingredients": ["farro", "courgette", "paprika", "rucola", "Parmezaanse kaas", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 380,
+      "tags": ["vegetarisch", "salade", "gezond", "granen"]
+    },
+    {
+      "title": "Pizza Diavola",
+      "description": "Pikante pizza met salami piccante en peperoncino. Voor wie van pittig houdt.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "salami piccante", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 550,
+      "tags": ["carnivoor", "pizza", "spicy", "comfort-food"]
+    },
+    {
+      "title": "Cozze alla Marinara",
+      "description": "Mosselen in tomatensaus met knoflook en peterselie. Een klassiek zeevruchtengerecht.",
+      "ingredients": ["mosselen", "tomaten", "knoflook", "witte wijn", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 280,
+      "tags": ["pescetarisch", "zeevruchten", "licht", "gezond"]
+    },
+    {
+      "title": "Pasta Primavera",
+      "description": "Lichte pasta met voorjaarsgroenten en knoflook-olie. Fris en gezond.",
+      "ingredients": ["pasta", "asperges", "erwten", "courgette", "worteltjes", "knoflook", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 420,
+      "tags": ["vegan", "pasta", "gezond", "lente", "groenten"]
+    },
+    {
+      "title": "Porchetta",
+      "description": "Gerolde en gekruide varkensbuik uit de oven. Een feestelijk hoofdgerecht vol smaak.",
+      "ingredients": ["varkensbuik", "venkel", "rozemarijn", "knoflook", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 150,
+      "calories": 720,
+      "tags": ["carnivoor", "feestelijk", "ovenschotel", "vet"]
+    },
+    {
+      "title": "Insalata Caprese di Pomodori",
+      "description": "Tomaten salade met verschillende soorten tomaten, mozzarella en pesto. Kleurrijk en vers.",
+      "ingredients": ["diverse tomaten", "burrata", "pesto", "basilicum", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 10,
+      "calories": 320,
+      "tags": ["vegetarisch", "salade", "snel", "zomer", "licht"]
+    },
+    {
+      "title": "Orecchiette con Cime di Rapa",
+      "description": "Pasta met broccolirabe, ansjovis en knoflook. Een authentiek Apulisch gerecht.",
+      "ingredients": ["orecchiette", "cime di rapa", "ansjovis", "knoflook", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 420,
+      "tags": ["pescetarisch", "pasta", "groenten", "klassiek"]
+    },
+    {
+      "title": "Parmigiana di Melanzane",
+      "description": "Aubergineschotel met tomatensaus, mozzarella en Parmezaan. Rijk en hartig.",
+      "ingredients": ["aubergine", "tomatensaus", "mozzarella", "Parmezaanse kaas", "basilicum", "eieren"],
+      "cuisine": "italian",
+      "cook_time": 75,
+      "calories": 480,
+      "tags": ["vegetarisch", "ovenschotel", "comfort-food", "klassiek"]
+    },
+    {
+      "title": "Salmone alla Griglia",
+      "description": "Gegrilde zalm met citroen en kruiden. Simpel, gezond en snel klaar.",
+      "ingredients": ["zalm", "citroen", "rozemarijn", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 420,
+      "tags": ["pescetarisch", "vis", "gezond", "snel", "gegrild"]
+    },
+    {
+      "title": "Ravioli al Burro e Salvia",
+      "description": "Gevulde pasta met boter-saliesaus. Elegant en verrassend eenvoudig.",
+      "ingredients": ["ravioli", "boter", "salie", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 520,
+      "tags": ["vegetarisch", "pasta", "snel", "klassiek"]
+    },
+    {
+      "title": "Zuppa di Lenticchie",
+      "description": "Hartige linzensoep met groenten en kruiden. Voedzaam en troostrijk.",
+      "ingredients": ["linzen", "tomaten", "wortel", "selderij", "ui", "knoflook", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 320,
+      "tags": ["vegan", "soep", "gezond", "comfort-food", "peulvruchten"]
+    },
+    {
+      "title": "Cotoletta alla Milanese",
+      "description": "Gepaneerde kalfskotelet, knapperig gebakken. Een Milanese klassieker.",
+      "ingredients": ["kalfskotelet", "eieren", "broodkruim", "Parmezaanse kaas", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 580,
+      "tags": ["carnivoor", "klassiek", "gepaneerd", "feestelijk"]
+    },
+    {
+      "title": "Pizza Marinara",
+      "description": "Eenvoudige pizza met alleen tomatensaus, knoflook en oregano. Puur en smaakrijk.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "knoflook", "oregano", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 380,
+      "tags": ["vegan", "pizza", "simpel", "klassiek"]
+    },
+    {
+      "title": "Peperonata",
+      "description": "Gestoofde paprika met tomaten en ui. Perfect als bijgerecht of op brood.",
+      "ingredients": ["paprika", "tomaten", "ui", "knoflook", "olijfolie", "basilicum"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 180,
+      "tags": ["vegan", "bijgerecht", "gezond", "groenten"]
+    },
+    {
+      "title": "Spaghetti al Limone",
+      "description": "Romige pasta met citroen en Parmezaanse kaas. Fris en elegant.",
+      "ingredients": ["spaghetti", "citroen", "room", "Parmezaanse kaas", "boter"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 480,
+      "tags": ["vegetarisch", "pasta", "snel", "fris"]
+    },
+    {
+      "title": "Cacciucco",
+      "description": "Toscaanse vissoep met diverse zeevruchten en vis. Een feestelijke zeevruchten stew.",
+      "ingredients": ["diverse vis", "zeevruchten", "tomaten", "witte wijn", "knoflook", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 50,
+      "calories": 420,
+      "tags": ["pescetarisch", "soep", "zeevruchten", "feestelijk"]
+    },
+    {
+      "title": "Focaccia met Rozemarijn",
+      "description": "Knapperig platbrood met rozemarijn en zeezout. Perfect als maaltijd met salade.",
+      "ingredients": ["bloem", "rozemarijn", "olijfolie", "zeezout", "gist"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 420,
+      "tags": ["vegan", "brood", "bijgerecht", "zelfgemaakt"]
+    },
+    {
+      "title": "Involtini di Melanzane",
+      "description": "Auberginerolletjes gevuld met ricotta en spinazie. Licht en smaakvol.",
+      "ingredients": ["aubergine", "ricotta", "spinazie", "Parmezaanse kaas", "tomatensaus"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 340,
+      "tags": ["vegetarisch", "ovenschotel", "gezond", "groenten"]
+    },
+    {
+      "title": "Tonno e Fagioli",
+      "description": "Snelle salade met tonijn en witte bonen. Eiwitrijk en vullend.",
+      "ingredients": ["tonijn", "witte bonen", "rode ui", "peterselie", "citroen", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 10,
+      "calories": 380,
+      "tags": ["pescetarisch", "salade", "snel", "gezond", "eiwit"]
+    },
+    {
+      "title": "Risotto al Radicchio",
+      "description": "Risotto met bittere radicchio en Parmezaanse kaas. Elegant en verrassend.",
+      "ingredients": ["arborio rijst", "radicchio", "witte wijn", "bouillon", "Parmezaanse kaas", "ui"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 440,
+      "tags": ["vegetarisch", "risotto", "bitter", "feestelijk"]
+    },
+    {
+      "title": "Pollo al Limone",
+      "description": "Kip in citroensaus met kappertjes. Fris en snel klaar.",
+      "ingredients": ["kipfilet", "citroen", "kappertjes", "witte wijn", "boter", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 420,
+      "tags": ["carnivoor", "snel", "gezond", "fris"]
+    },
+    {
+      "title": "Pasta alla Gricia",
+      "description": "Romeinse pasta met guanciale en Pecorino. De voorloper van carbonara.",
+      "ingredients": ["pasta", "guanciale", "Pecorino Romano", "zwarte peper"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 560,
+      "tags": ["carnivoor", "pasta", "klassiek", "simpel"]
+    },
+    {
+      "title": "Verdure alla Griglia",
+      "description": "Gegrilde seizoensgroenten met kruiden en olijfolie. Gezond en kleurrijk.",
+      "ingredients": ["courgette", "aubergine", "paprika", "ui", "knoflook", "olijfolie", "kruiden"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 220,
+      "tags": ["vegan", "bijgerecht", "gezond", "gegrild", "groenten"]
+    },
+    {
+      "title": "Arancini",
+      "description": "Gefrituurde rijstballen gevuld met ragù en mozzarella. Knapperig en hartverwarmend.",
+      "ingredients": ["risotto rijst", "ragù", "mozzarella", "eieren", "broodkruim"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 480,
+      "tags": ["carnivoor", "comfort-food", "gefrituurde", "siciliaans"]
+    },
+    {
+      "title": "Stracciatella Soup",
+      "description": "Lichte soep met eieren en Parmezaanse kaas. Troostrijk en simpel.",
+      "ingredients": ["bouillon", "eieren", "Parmezaanse kaas", "spinazie", "nootmuskaat"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 180,
+      "tags": ["vegetarisch", "soep", "snel", "licht"]
+    },
+    {
+      "title": "Bistecca alla Fiorentina",
+      "description": "Grote T-bone steak, gegrild en geserveerd met citroen. Een Toscaanse specialiteit.",
+      "ingredients": ["T-bone steak", "rozemarijn", "knoflook", "citroen", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 680,
+      "tags": ["carnivoor", "gegrild", "feestelijk", "vlees"]
+    },
+    {
+      "title": "Pappa al Pomodoro",
+      "description": "Toscaanse tomatensoep met oud brood. Hartig en troostrijk.",
+      "ingredients": ["tomaten", "oud brood", "knoflook", "basilicum", "olijfolie", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 280,
+      "tags": ["vegan", "soep", "comfort-food", "restjesrecept"]
+    },
+    {
+      "title": "Pasta al Pesto Genovese",
+      "description": "Pasta met verse basilicumpesto. Fris en aromatisch.",
+      "ingredients": ["pasta", "basilicum", "pijnboompitten", "Parmezaanse kaas", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 520,
+      "tags": ["vegetarisch", "pasta", "snel", "klassiek"]
+    },
+    {
+      "title": "Polenta con Funghi",
+      "description": "Romige polenta met sautéed paddenstoelen. Comfort food op zijn Italiaans.",
+      "ingredients": ["polenta", "paddenstoelen", "Parmezaanse kaas", "boter", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 380,
+      "tags": ["vegetarisch", "comfort-food", "paddenstoelen", "granen"]
+    },
+    {
+      "title": "Gamberi alla Busara",
+      "description": "Garnalen in pittige tomatensaus met broodkruim. Een Venetiaanse klassieker.",
+      "ingredients": ["garnalen", "tomaten", "knoflook", "peperoncino", "witte wijn", "broodkruim"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 320,
+      "tags": ["pescetarisch", "zeevruchten", "spicy", "klassiek"]
+    },
+    {
+      "title": "Pizza Vegetariana",
+      "description": "Pizza met diverse gegrilde groenten en mozzarella. Kleurrijk en gezond.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "courgette", "aubergine", "paprika", "champignons"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 480,
+      "tags": ["vegetarisch", "pizza", "gezond", "groenten"]
+    },
+    {
+      "title": "Fagiolini al Pomodoro",
+      "description": "Sperziebonen in tomatensaus met knoflook. Simpel en lekker bijgerecht.",
+      "ingredients": ["sperziebonen", "tomaten", "knoflook", "ui", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 140,
+      "tags": ["vegan", "bijgerecht", "gezond", "groenten"]
+    },
+    {
+      "title": "Tagliatelle al Ragù",
+      "description": "Brede pasta met klassieke Bolognese vleessaus. Een Italiaanse favoriet.",
+      "ingredients": ["tagliatelle", "gehakt", "tomaten", "wortel", "selderij", "ui", "rode wijn"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 620,
+      "tags": ["carnivoor", "pasta", "klassiek", "comfort-food"]
+    },
+    {
+      "title": "Cioppino",
+      "description": "San Francisco-Italiaanse vissoep met diverse zeevruchten. Rijk en smaakrijk.",
+      "ingredients": ["diverse vis", "garnalen", "mosselen", "tomaten", "witte wijn", "venkel"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 380,
+      "tags": ["pescetarisch", "soep", "zeevruchten", "feestelijk"]
+    },
+    {
+      "title": "Fiori di Zucca Ripieni",
+      "description": "Gevulde courgettebloesmen met ricotta en ansjovis. Een delicatesse.",
+      "ingredients": ["courgettebloesmen", "ricotta", "ansjovis", "eieren", "bloem"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 280,
+      "tags": ["pescetarisch", "feestelijk", "gefrituurde", "speciaal"]
+    },
+    {
+      "title": "Pasta Cacio e Pepe",
+      "description": "Romeinse pasta met Pecorino en zwarte peper. Simpel maar perfect.",
+      "ingredients": ["pasta", "Pecorino Romano", "zwarte peper", "pastakookwater"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 480,
+      "tags": ["vegetarisch", "pasta", "snel", "klassiek", "simpel"]
+    },
+    {
+      "title": "Acquacotta",
+      "description": "Toscaanse broodsoep met groenten en ei. Rustieker wordt het niet.",
+      "ingredients": ["oud brood", "tomaten", "ui", "selderij", "eieren", "Pecorino"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 320,
+      "tags": ["vegetarisch", "soep", "comfort-food", "restjesrecept"]
+    },
+    {
+      "title": "Scaloppine ai Funghi",
+      "description": "Kalfsoester met paddenstoelen in roomsaus. Elegant en snel.",
+      "ingredients": ["kalfsoester", "paddenstoelen", "room", "witte wijn", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 480,
+      "tags": ["carnivoor", "snel", "feestelijk", "paddenstoelen"]
+    },
+    {
+      "title": "Farinata",
+      "description": "Ligurische pannenkoek van kikkererwtenmeel. Glutenvrij en eiwitrijk.",
+      "ingredients": ["kikkererwtenmeel", "water", "olijfolie", "rozemarijn", "zout"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 320,
+      "tags": ["vegan", "glutenvrij", "simpel", "eiwit"]
+    },
+    {
+      "title": "Sarde a Beccafico",
+      "description": "Gevulde sardines met broodkruim en pijnboompitten. Een Siciliaanse delicatesse.",
+      "ingredients": ["sardines", "broodkruim", "pijnboompitten", "rozijnen", "citroen", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 380,
+      "tags": ["pescetarisch", "vis", "feestelijk", "siciliaans"]
+    },
+    {
+      "title": "Risi e Bisi",
+      "description": "Venetiaanse risotto met erwten. Comfort food van de hoogste orde.",
+      "ingredients": ["arborio rijst", "erwten", "pancetta", "Parmezaanse kaas", "ui", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 460,
+      "tags": ["carnivoor", "risotto", "comfort-food", "klassiek"]
+    },
+    {
+      "title": "Calamari Ripieni",
+      "description": "Gevulde inktvis met broodkruim en kruiden. Indrukwekkend maar eenvoudig.",
+      "ingredients": ["inktvis", "broodkruim", "ansjovis", "kappertjes", "peterselie", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 340,
+      "tags": ["pescetarisch", "zeevruchten", "feestelijk", "ovenschotel"]
+    },
+    {
+      "title": "Tortellini in Brodo",
+      "description": "Gevulde pasta in heldere bouillon. Een klassieke troostmaaltijd.",
+      "ingredients": ["tortellini", "vleesbouillon", "Parmezaanse kaas", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 380,
+      "tags": ["carnivoor", "soep", "comfort-food", "klassiek"]
+    },
+    {
+      "title": "Pesce all'Acqua Pazza",
+      "description": "Vis gekookt in 'gek water' met tomaten en knoflook. Licht en gezond.",
+      "ingredients": ["witte vis", "tomaten", "knoflook", "peterselie", "witte wijn", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 320,
+      "tags": ["pescetarisch", "vis", "gezond", "licht"]
+    },
+    {
+      "title": "Penne all'Amatriciana",
+      "description": "Pasta met guanciale, tomaten en Pecorino. Een Romeinse klassieker.",
+      "ingredients": ["penne", "guanciale", "tomaten", "Pecorino Romano", "peperoncino", "ui"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 540,
+      "tags": ["carnivoor", "pasta", "klassiek", "spicy"]
+    },
+    {
+      "title": "Zucchine alla Scapece",
+      "description": "Gemarineerde courgette met azijn en munt. Verfrissend en aromatisch.",
+      "ingredients": ["courgette", "azijn", "munt", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 180,
+      "tags": ["vegan", "bijgerecht", "gezond", "gemarineerd"]
+    },
+    {
+      "title": "Seppie in Umido",
+      "description": "Gestoomde inktvis met erwten en tomaten. Een Venetiaanse favoriet.",
+      "ingredients": ["inktvis", "erwten", "tomaten", "witte wijn", "knoflook", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 320,
+      "tags": ["pescetarisch", "zeevruchten", "stoofpot", "klassiek"]
+    },
+    {
+      "title": "Pizza Capricciosa",
+      "description": "Pizza met ham, champignons, artisjokken en olijven. Een feestje aan toppings.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "ham", "champignons", "artisjokken", "olijven"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 560,
+      "tags": ["carnivoor", "pizza", "comfort-food", "feestelijk"]
+    },
+    {
+      "title": "Pesto Trapanese",
+      "description": "Siciliaanse pesto met tomaten, amandelen en basilicum. Fruitig en nootachtig.",
+      "ingredients": ["pasta", "tomaten", "amandelen", "basilicum", "knoflook", "Pecorino"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 480,
+      "tags": ["vegetarisch", "pasta", "siciliaans", "noten"]
+    },
+    {
+      "title": "Coniglio alla Cacciatora",
+      "description": "Konijn gestoord met tomaten en olijven. Een traditioneel jachtgerecht.",
+      "ingredients": ["konijn", "tomaten", "olijven", "rozemarijn", "witte wijn", "ui"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 480,
+      "tags": ["carnivoor", "stoofpot", "feestelijk", "wildvlees"]
+    },
+    {
+      "title": "Panzanella con Pesche",
+      "description": "Zomerse broodsalade met perziken en tomaten. Zoet en hartig perfect gecombineerd.",
+      "ingredients": ["oud brood", "perziken", "tomaten", "basilicum", "rode ui", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 340,
+      "tags": ["vegan", "salade", "zomer", "fruit"]
+    },
+    {
+      "title": "Pasta con le Sarde",
+      "description": "Siciliaanse pasta met sardines, venkel en rozijnen. Een unieke smaakcombinatie.",
+      "ingredients": ["pasta", "sardines", "venkel", "rozijnen", "pijnboompitten", "saffraan"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 520,
+      "tags": ["pescetarisch", "pasta", "siciliaans", "vis"]
+    },
+    {
+      "title": "Carciofi alla Romana",
+      "description": "Romeinse artisjokken met knoflook en munt. Een klassieke voorjaars delicatesse.",
+      "ingredients": ["artisjokken", "knoflook", "munt", "peterselie", "citroen", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 180,
+      "calories": 180,
+      "tags": ["vegan", "bijgerecht", "gezond", "lente"]
+    },
+    {
+      "title": "Trippa alla Romana",
+      "description": "Pens in tomatensaus met munt en Pecorino. Een traditioneel Romeins gerecht.",
+      "ingredients": ["pens", "tomaten", "munt", "Pecorino Romano", "ui", "wortel"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 380,
+      "tags": ["carnivoor", "klassiek", "stoofpot", "orgaanvlees"]
+    },
+    {
+      "title": "Risotto nero",
+      "description": "Zwarte risotto met inktvisinkt en zeevruchten. Dramatisch en delicieus.",
+      "ingredients": ["arborio rijst", "inktvis", "inktvisinkt", "witte wijn", "bouillon", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 460,
+      "tags": ["pescetarisch", "risotto", "zeevruchten", "feestelijk"]
+    },
+    {
+      "title": "Pasta e Ceci",
+      "description": "Pasta met kikkererwten in tomaten-rozemarijn bouillon. Voedzaam en hartverwarmend.",
+      "ingredients": ["pasta", "kikkererwten", "tomaten", "rozemarijn", "knoflook", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 420,
+      "tags": ["vegan", "soep", "comfort-food", "peulvruchten"]
+    },
+    {
+      "title": "Involtini di Pesce Spada",
+      "description": "Zwaardvisrolletjes met broodkruim en kappertjes. Een Siciliaanse specialiteit.",
+      "ingredients": ["zwaardvis", "broodkruim", "kappertjes", "citroen", "ui", "laurier"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 360,
+      "tags": ["pescetarisch", "vis", "feestelijk", "siciliaans"]
+    },
+    {
+      "title": "Pizza Bianca",
+      "description": "Witte pizza met mozzarella, ricotta en rozemarijn. Zonder tomatensaus maar vol smaak.",
+      "ingredients": ["pizzadeeg", "mozzarella", "ricotta", "rozemarijn", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 520,
+      "tags": ["vegetarisch", "pizza", "kazig", "romig"]
+    },
+    {
+      "title": "Carpaccio di Manzo",
+      "description": "Dun gesneden rauwe rundvlees met rucola en Parmezaanse kaas. Elegant en licht.",
+      "ingredients": ["rundvlees", "rucola", "Parmezaanse kaas", "citroen", "olijfolie", "kappertjes"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 280,
+      "tags": ["carnivoor", "rauw", "feestelijk", "licht"]
+    },
+    {
+      "title": "Gnocchi alla Sorrentina",
+      "description": "Gnocchi met tomatensaus en gesmolten mozzarella uit de oven. Pure comfort.",
+      "ingredients": ["gnocchi", "tomatensaus", "mozzarella", "basilicum", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 520,
+      "tags": ["vegetarisch", "ovenschotel", "comfort-food", "kazig"]
+    },
+    {
+      "title": "Baccalà alla Vicentina",
+      "description": "Gestoomde stokvis in melk met ui en ansjovis. Een Venetiaanse klassieker.",
+      "ingredients": ["stokvis", "melk", "ui", "ansjovis", "Parmezaanse kaas", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 420,
+      "tags": ["pescetarisch", "vis", "klassiek", "stoofpot"]
+    },
+    {
+      "title": "Pasta alla Carbonara di Zucchine",
+      "description": "Vegetarische twist op carbonara met courgette. Lichter maar even lekker.",
+      "ingredients": ["pasta", "courgette", "eieren", "Parmezaanse kaas", "zwarte peper", "munt"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 440,
+      "tags": ["vegetarisch", "pasta", "romig", "groenten"]
+    },
+    {
+      "title": "Anguilla alla Veneziana",
+      "description": "Venetiaanse paling met laurier en azijn. Een traditionele delicatesse.",
+      "ingredients": ["paling", "laurier", "witte wijn azijn", "ui", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 480,
+      "tags": ["pescetarisch", "vis", "klassiek", "feestelijk"]
+    },
+    {
+      "title": "Fave e Pecorino",
+      "description": "Verse tuinbonen met Pecorino kaas. Een eenvoudige Romeinse lente klassieker.",
+      "ingredients": ["verse tuinbonen", "Pecorino Romano", "olijfolie", "zout"],
+      "cuisine": "italian",
+      "cook_time": 10,
+      "calories": 320,
+      "tags": ["vegetarisch", "simpel", "lente", "snel"]
+    },
+    {
+      "title": "Pasta con Broccoli",
+      "description": "Pasta met broccoli, ansjovis en knoflook. Simpel en voedzaam.",
+      "ingredients": ["pasta", "broccoli", "ansjovis", "knoflook", "peperoncino", "Pecorino"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 420,
+      "tags": ["pescetarisch", "pasta", "gezond", "groenten"]
+    },
+    {
+      "title": "Braciole",
+      "description": "Gevulde rundvleesrolletjes in tomatensaus. Een Napolitaanse zondagse traditie.",
+      "ingredients": ["rundvlees", "broodkruim", "Pecorino", "peterselie", "knoflook", "tomatensaus"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 560,
+      "tags": ["carnivoor", "stoofpot", "feestelijk", "klassiek"]
+    },
+    {
+      "title": "Crostini Toscani",
+      "description": "Toscaanse toast met kippenleverpaté. Een rustieke voorgerecht als hoofdmaaltijd met salade.",
+      "ingredients": ["ciabatta", "kippenlevers", "kappertjes", "ansjovis", "witte wijn", "boter"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 380,
+      "tags": ["carnivoor", "orgaanvlees", "klassiek", "toscaans"]
+    },
+    {
+      "title": "Spaghetti ai Ricci di Mare",
+      "description": "Pasta met zee-egels. Een luxe en zeldzame delicatesse uit Sardinië.",
+      "ingredients": ["spaghetti", "zee-egel roe", "knoflook", "peterselie", "olijfolie", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 420,
+      "tags": ["pescetarisch", "pasta", "luxe", "zeevruchten"]
+    },
+    {
+      "title": "Pizza Prosciutto e Funghi",
+      "description": "Pizza met ham en champignons. Een Italiaanse favoriet.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "gekookte ham", "champignons"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 520,
+      "tags": ["carnivoor", "pizza", "klassiek", "comfort-food"]
+    },
+    {
+      "title": "Insalata di Farro",
+      "description": "Farro salade met gegrilde groenten en feta. Gezond en vullend.",
+      "ingredients": ["farro", "courgette", "paprika", "feta", "rucola", "citroen"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 420,
+      "tags": ["vegetarisch", "salade", "gezond", "granen"]
+    },
+    {
+      "title": "Pollo alla Romana",
+      "description": "Kip gestoord met paprika in tomatensaus. Een kleurrijk en smaakrijk gerecht.",
+      "ingredients": ["kip", "paprika", "tomaten", "witte wijn", "rozemarijn", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 50,
+      "calories": 480,
+      "tags": ["carnivoor", "stoofpot", "comfort-food", "groenten"]
+    },
+    {
+      "title": "Burrata met Tomaten",
+      "description": "Romige burrata met heirloom tomaten en basilicum. Luxe en fris.",
+      "ingredients": ["burrata", "tomaten", "basilicum", "olijfolie", "balsamico", "zeezout"],
+      "cuisine": "italian",
+      "cook_time": 10,
+      "calories": 380,
+      "tags": ["vegetarisch", "snel", "luxe", "zomer"]
+    },
+    {
+      "title": "Pasta Fagioli e Cavolo Nero",
+      "description": "Toscaanse pasta met bonen en zwarte kool. Hartverwarmend en voedzaam.",
+      "ingredients": ["pasta", "cannellini bonen", "cavolo nero", "tomaten", "knoflook", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 400,
+      "tags": ["vegan", "soep", "gezond", "comfort-food"]
+    },
+    {
+      "title": "Salsiccia e Friarielli",
+      "description": "Italiaanse worst met broccolirabe. Een Napolitaanse straatvoedel klassieker.",
+      "ingredients": ["Italiaanse worst", "friarielli", "knoflook", "peperoncino", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 520,
+      "tags": ["carnivoor", "snel", "groenten", "spicy"]
+    },
+    {
+      "title": "Riso al Salto",
+      "description": "Knapperige rijstpannenkoek gemaakt van restjes risotto. Een Milanese klassieker.",
+      "ingredients": ["risotto", "boter", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 380,
+      "tags": ["vegetarisch", "restjesrecept", "snel", "knapperig"]
+    },
+    {
+      "title": "Orata al Forno",
+      "description": "Hele dorade uit de oven met citroenen en kruiden. Elegant en eenvoudig.",
+      "ingredients": ["dorade", "citroen", "tijm", "rozemarijn", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 360,
+      "tags": ["pescetarisch", "vis", "gezond", "ovenschotel"]
+    },
+    {
+      "title": "Pasta al Forno",
+      "description": "Ovenpasta met bechamel, gehakt en mozzarella. Italiaanse mac and cheese.",
+      "ingredients": ["pasta", "gehakt", "bechamelsaus", "mozzarella", "Parmezaanse kaas", "tomatensaus"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 640,
+      "tags": ["carnivoor", "ovenschotel", "comfort-food", "kazig"]
+    },
+    {
+      "title": "Ceci al Rosmarino",
+      "description": "Kikkererwten met rozemarijn en knoflook. Een simpel en voedzaam gerecht.",
+      "ingredients": ["kikkererwten", "rozemarijn", "knoflook", "tomaten", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 320,
+      "tags": ["vegan", "gezond", "peulvruchten", "simpel"]
+    },
+    {
+      "title": "Agnolotti del Plin",
+      "description": "Piemontese gevulde pasta met vlees in boter-saliesaus. Elegant en rijk.",
+      "ingredients": ["agnolotti", "rundvlees", "varkensvlees", "boter", "salie", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 90,
+      "calories": 580,
+      "tags": ["carnivoor", "pasta", "feestelijk", "klassiek"]
+    },
+    {
+      "title": "Sarde in Saor",
+      "description": "Venetiaanse zure sardines met ui en pijnboompitten. Een klassieke cicchetti.",
+      "ingredients": ["sardines", "ui", "pijnboompitten", "rozijnen", "azijn", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 180,
+      "calories": 380,
+      "tags": ["pescetarisch", "vis", "zoetzuur", "gemarineerd"]
+    },
+    {
+      "title": "Pasta con Zucca",
+      "description": "Pasta met pompoen, salie en amaretti koekjes. Een unieke Noord-Italiaanse combinatie.",
+      "ingredients": ["pasta", "pompoen", "salie", "amaretti", "Parmezaanse kaas", "boter"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 480,
+      "tags": ["vegetarisch", "pasta", "herfst", "zoet-hartig"]
+    },
+    {
+      "title": "Fegato alla Veneziana",
+      "description": "Venetiaanse kalfslevers met ui. Een klassiek orgaanvlees gerecht.",
+      "ingredients": ["kalfslever", "ui", "witte wijn", "peterselie", "boter"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 380,
+      "tags": ["carnivoor", "orgaanvlees", "klassiek", "snel"]
+    },
+    {
+      "title": "Pizza Ortolana",
+      "description": "Tuinierspizza met gegrilde groenten. Kleurrijk en gezond.",
+      "ingredients": ["pizzadeeg", "tomatensaus", "mozzarella", "aubergine", "courgette", "paprika", "ui"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 460,
+      "tags": ["vegetarisch", "pizza", "gezond", "groenten"]
+    },
+    {
+      "title": "Zuppa di Pesce",
+      "description": "Eenvoudige maar rijke vissoep met verse kruiden. Perfect voor doordeweeks.",
+      "ingredients": ["diverse vis", "tomaten", "witte wijn", "knoflook", "peterselie", "peperoncino"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 340,
+      "tags": ["pescetarisch", "soep", "vis", "gezond"]
+    },
+    {
+      "title": "Parmigiana Bianca",
+      "description": "Witte aubergine parmigiana met bechamel in plaats van tomatensaus. Een romige twist.",
+      "ingredients": ["aubergine", "bechamelsaus", "mozzarella", "Parmezaanse kaas", "nootmuskaat"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 520,
+      "tags": ["vegetarisch", "ovenschotel", "romig", "comfort-food"]
+    },
+    {
+      "title": "Linguine ai Frutti di Mare",
+      "description": "Linguine met gemengde zeevruchten in witte wijnsaus. Een feestelijke klassieker.",
+      "ingredients": ["linguine", "gemengde zeevruchten", "witte wijn", "tomaten", "knoflook", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 480,
+      "tags": ["pescetarisch", "pasta", "zeevruchten", "feestelijk"]
+    },
+    {
+      "title": "Trippa alla Fiorentina",
+      "description": "Florentijnse pens met tomaten en Parmezaanse kaas. Een traditioneel comfort gerecht.",
+      "ingredients": ["pens", "tomaten", "wortel", "selderij", "ui", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 120,
+      "calories": 360,
+      "tags": ["carnivoor", "stoofpot", "orgaanvlees", "klassiek"]
+    },
+    {
+      "title": "Asparagi alla Parmigiana",
+      "description": "Asperges met Parmezaanse kaas en ei uit de oven. Perfect voorjaarsgerecht.",
+      "ingredients": ["groene asperges", "Parmezaanse kaas", "eieren", "boter"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 280,
+      "tags": ["vegetarisch", "ovenschotel", "lente", "groenten"]
+    },
+    {
+      "title": "Pasta alla Boscaiola",
+      "description": "Bosrijke pasta met paddenstoelen en worst. Hartig en vullend.",
+      "ingredients": ["pasta", "paddenstoelen", "Italiaanse worst", "room", "Parmezaanse kaas", "peterselie"],
+      "cuisine": "italian",
+      "cook_time": 30,
+      "calories": 580,
+      "tags": ["carnivoor", "pasta", "paddenstoelen", "romig"]
+    },
+    {
+      "title": "Caponata di Pesce Spada",
+      "description": "Siciliaanse zwaardvis caponata. Zeevruchten versie van de klassieker.",
+      "ingredients": ["zwaardvis", "aubergine", "tomaten", "kappertjes", "olijven", "azijn"],
+      "cuisine": "italian",
+      "cook_time": 45,
+      "calories": 420,
+      "tags": ["pescetarisch", "vis", "siciliaans", "zoetzuur"]
+    },
+    {
+      "title": "Risotto ai Carciofi",
+      "description": "Artisjokken risotto met citroen. Een elegante voorjaarsklassieker.",
+      "ingredients": ["arborio rijst", "artisjokken", "citroen", "witte wijn", "Parmezaanse kaas", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 440,
+      "tags": ["vegetarisch", "risotto", "lente", "feestelijk"]
+    },
+    {
+      "title": "Tonno alla Piastra",
+      "description": "Gegrilde tonijn met citroen en rozemarijn. Simpel en gezond.",
+      "ingredients": ["tonijnsteak", "citroen", "rozemarijn", "knoflook", "olijfolie"],
+      "cuisine": "italian",
+      "cook_time": 15,
+      "calories": 340,
+      "tags": ["pescetarisch", "vis", "gezond", "snel", "gegrild"]
+    },
+    {
+      "title": "Gnocchi al Gorgonzola",
+      "description": "Gnocchi in romige gorgonzola saus. Rijk en decadent.",
+      "ingredients": ["gnocchi", "gorgonzola", "room", "walnoten", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 560,
+      "tags": ["vegetarisch", "pasta", "kazig", "romig"]
+    },
+    {
+      "title": "Spiedini di Carne",
+      "description": "Gegrilde vleesspiezen met paprika en ui. Perfect voor de barbecue.",
+      "ingredients": ["rundvlees", "paprika", "ui", "courgette", "olijfolie", "rozemarijn"],
+      "cuisine": "italian",
+      "cook_time": 25,
+      "calories": 420,
+      "tags": ["carnivoor", "gegrild", "bbq", "groenten"]
+    },
+    {
+      "title": "Insalata di Polpo",
+      "description": "Octopus salade met aardappels, citroen en peterselie. Fris en licht.",
+      "ingredients": ["octopus", "aardappels", "citroen", "peterselie", "olijfolie", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 320,
+      "tags": ["pescetarisch", "salade", "zeevruchten", "gezond"]
+    },
+    {
+      "title": "Pasta con Ricotta e Spinaci",
+      "description": "Pasta met ricotta en spinazie. Romig en gezond.",
+      "ingredients": ["pasta", "ricotta", "spinazie", "Parmezaanse kaas", "nootmuskaat", "knoflook"],
+      "cuisine": "italian",
+      "cook_time": 20,
+      "calories": 460,
+      "tags": ["vegetarisch", "pasta", "gezond", "romig"]
+    },
+    {
+      "title": "Peperoni Ripieni",
+      "description": "Gevulde paprika met rijst, tomaten en kruiden. Een kleurrijk eenpansgerecht.",
+      "ingredients": ["paprika", "rijst", "tomaten", "ui", "knoflook", "basilicum", "Parmezaanse kaas"],
+      "cuisine": "italian",
+      "cook_time": 60,
+      "calories": 380,
+      "tags": ["vegetarisch", "ovenschotel", "gezond", "one-pot"]
+    },
+    {
+      "title": "Spigola al Sale",
+      "description": "Zeebaars in zoutkorst. Dramatisch en ongelooflijk mals.",
+      "ingredients": ["zeebaars", "grof zeezout", "citroen", "kruiden"],
+      "cuisine": "italian",
+      "cook_time": 40,
+      "calories": 320,
+      "tags": ["pescetarisch", "vis", "feestelijk", "speciaal"]
+    },
+    {
+      "title": "Pasta e Patate",
+      "description": "Napolitaanse pasta met aardappels. Comfort food op z'n best.",
+      "ingredients": ["pasta", "aardappels", "pancetta", "Pecorino", "ui", "bouillon"],
+      "cuisine": "italian",
+      "cook_time": 35,
+      "calories": 520,
+      "tags": ["carnivoor", "comfort-food", "one-pot", "klassiek"]
+    }
+  ]
+}
